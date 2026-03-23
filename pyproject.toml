@@ -1,0 +1,12 @@
+[project]
+name = "folder2"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=6.0.3",
+    "djangorestframework>=3.17.0",
+    "factory-boy>=3.3.3",
+    "pytest>=9.0.2",
+    "pytest-django>=4.12.0",
+]
